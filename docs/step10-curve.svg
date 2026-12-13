@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" fill="white"/><g font-size="14" font-family="sans-serif" fill="#172a40">
+<text x="60" y="32" fill="#1d4ed8">DOCKER · 池 0</text>
+<text x="270" y="32" fill="#0891b2">DOCKER · 池 2</text>
+<text x="480" y="32" fill="#9d174d">OCI · 池 0</text>
+<text x="690" y="32" fill="#ea580c">OCI · 池 2</text>
+<text x="60" y="72">成功关箱 / 秒</text>
+<path d="M60 340h384" stroke="#d5dde4"/><text x="52" y="344" text-anchor="end">0</text>
+<path d="M60 280h384" stroke="#d5dde4"/><text x="52" y="284" text-anchor="end">8</text>
+<path d="M60 220h384" stroke="#d5dde4"/><text x="52" y="224" text-anchor="end">16</text>
+<path d="M60 160h384" stroke="#d5dde4"/><text x="52" y="164" text-anchor="end">24</text>
+<path d="M60 100h384" stroke="#d5dde4"/><text x="52" y="104" text-anchor="end">32</text>
+<text x="108" y="362" text-anchor="middle">4</text>
+<text x="156" y="362" text-anchor="middle">8</text>
+<text x="204" y="362" text-anchor="middle">12</text>
+<text x="252" y="362" text-anchor="middle">16</text>
+<text x="348" y="362" text-anchor="middle">24</text>
+<text x="444" y="362" text-anchor="middle">32</text>
+<circle cx="108" cy="310.375" r="4" stroke="#1d4ed8" stroke-width="2" fill="#1d4ed8"/>
+<circle cx="156" cy="281.2" r="4" stroke="#1d4ed8" stroke-width="2" fill="#1d4ed8"/>
+<circle cx="204" cy="280.975" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<circle cx="252" cy="281.95" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<circle cx="348" cy="279.85" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<circle cx="444" cy="288.925" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<polyline points="108,310.375 156,281.2 204,280.975 252,281.95 348,279.85 444,288.925" fill="none" stroke="#1d4ed8" stroke-width="1.7"/>
+<circle cx="108" cy="310.075" r="4" stroke="#0891b2" stroke-width="2" fill="#0891b2"/>
+<circle cx="156" cy="280.75" r="4" stroke="#0891b2" stroke-width="2" fill="#0891b2"/>
+<circle cx="204" cy="280.0" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<circle cx="252" cy="278.5" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<circle cx="348" cy="280.675" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<circle cx="444" cy="280.225" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<polyline points="108,310.075 156,280.75 204,280.0 252,278.5 348,280.675 444,280.225" fill="none" stroke="#0891b2" stroke-width="1.7"/>
+<circle cx="108" cy="310.225" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="156" cy="280.9" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="204" cy="251.72500000000002" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="252" cy="222.4" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="348" cy="205.675" r="4" stroke="#9d174d" stroke-width="2" fill="white"/>
+<circle cx="444" cy="214.14999999999998" r="4" stroke="#9d174d" stroke-width="2" fill="white"/>
+<polyline points="108,310.225 156,280.9 204,251.72500000000002 252,222.4 348,205.675 444,214.14999999999998" fill="none" stroke="#9d174d" stroke-width="1.7"/>
+<circle cx="108" cy="310.15" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="156" cy="280.825" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="204" cy="251.425" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="252" cy="222.02499999999998" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="348" cy="195.32500000000002" r="4" stroke="#ea580c" stroke-width="2" fill="white"/>
+<circle cx="444" cy="197.57500000000002" r="4" stroke="#ea580c" stroke-width="2" fill="white"/>
+<polyline points="108,310.15 156,280.825 204,251.425 252,222.02499999999998 348,195.32500000000002 444,197.57500000000002" fill="none" stroke="#ea580c" stroke-width="1.7"/>
+<text x="535" y="72">首条命令 P99 / ms</text>
+<path d="M535 340h384" stroke="#d5dde4"/><text x="527" y="344" text-anchor="end">0</text>
+<path d="M535 280h384" stroke="#d5dde4"/><text x="527" y="284" text-anchor="end">500</text>
+<path d="M535 220h384" stroke="#d5dde4"/><text x="527" y="224" text-anchor="end">1000</text>
+<path d="M535 160h384" stroke="#d5dde4"/><text x="527" y="164" text-anchor="end">1500</text>
+<path d="M535 100h384" stroke="#d5dde4"/><text x="527" y="104" text-anchor="end">2000</text>
+<text x="583" y="362" text-anchor="middle">4</text>
+<text x="631" y="362" text-anchor="middle">8</text>
+<text x="679" y="362" text-anchor="middle">12</text>
+<text x="727" y="362" text-anchor="middle">16</text>
+<text x="823" y="362" text-anchor="middle">24</text>
+<text x="919" y="362" text-anchor="middle">32</text>
+<circle cx="583" cy="294.7996" r="4" stroke="#1d4ed8" stroke-width="2" fill="#1d4ed8"/>
+<circle cx="631" cy="286.5736" r="4" stroke="#1d4ed8" stroke-width="2" fill="#1d4ed8"/>
+<circle cx="679" cy="163.0156" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<circle cx="727" cy="151.23160000000001" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<circle cx="823" cy="155.536" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<circle cx="919" cy="110.55879999999999" r="4" stroke="#1d4ed8" stroke-width="2" fill="white"/>
+<polyline points="583,294.7996 631,286.5736 679,163.0156 727,151.23160000000001 823,155.536 919,110.55879999999999" fill="none" stroke="#1d4ed8" stroke-width="1.7"/>
+<circle cx="583" cy="308.2036" r="4" stroke="#0891b2" stroke-width="2" fill="#0891b2"/>
+<circle cx="631" cy="303.4132" r="4" stroke="#0891b2" stroke-width="2" fill="#0891b2"/>
+<circle cx="679" cy="142.69719999999998" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<circle cx="727" cy="143.4916" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<circle cx="823" cy="142.7836" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<circle cx="919" cy="136.5364" r="4" stroke="#0891b2" stroke-width="2" fill="white"/>
+<polyline points="583,308.2036 631,303.4132 679,142.69719999999998 727,143.4916 823,142.7836 919,136.5364" fill="none" stroke="#0891b2" stroke-width="1.7"/>
+<circle cx="583" cy="309.3304" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="631" cy="307.5724" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="679" cy="306.09159999999997" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="727" cy="299.9824" r="4" stroke="#9d174d" stroke-width="2" fill="#9d174d"/>
+<circle cx="823" cy="266.1976" r="4" stroke="#9d174d" stroke-width="2" fill="white"/>
+<circle cx="919" cy="252.9916" r="4" stroke="#9d174d" stroke-width="2" fill="white"/>
+<polyline points="583,309.3304 631,307.5724 679,306.09159999999997 727,299.9824 823,266.1976 919,252.9916" fill="none" stroke="#9d174d" stroke-width="1.7"/>
+<circle cx="583" cy="313.4308" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="631" cy="312.01" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="679" cy="310.0696" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="727" cy="306.2656" r="4" stroke="#ea580c" stroke-width="2" fill="#ea580c"/>
+<circle cx="823" cy="273.5644" r="4" stroke="#ea580c" stroke-width="2" fill="white"/>
+<circle cx="919" cy="267.3208" r="4" stroke="#ea580c" stroke-width="2" fill="white"/>
+<polyline points="583,313.4308 631,312.01 679,310.0696 727,306.2656 823,273.5644 919,267.3208" fill="none" stroke="#ea580c" stroke-width="1.7"/>
+<text x="480" y="400" text-anchor="middle">计划到达 / 秒　·　实心达标，空心未达标　·　每档 15 秒初筛</text></g></svg>

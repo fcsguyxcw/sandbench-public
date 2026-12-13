@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# benchmark 仓库的本地克隆（版本固定在 docs/BENCHMARK.md）
+data/
+# 运行产物：轨迹、判分结果
+runs/
